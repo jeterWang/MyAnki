@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Temporary data directories
+temp_cloze/
+temp_extract/
+temp_media/
+temp_source/
+temp_check/
